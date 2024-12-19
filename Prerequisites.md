@@ -30,6 +30,8 @@
     - Step 3: Install Node.js by running 'sudo apt update && curl -sL https://deb.nodesource.com/setup_22.x | sudo -E bash - && sudo apt-get install nodejs'
     - Step 4: Install GCC by running 'sudo apt update && sudo apt install build-essential'
     - Step 5: Install Node-gyp by running 'sudo apt update && sudo npm install -g node-gyp'
+    - Step 6: Install Dotnet
+    - Step 7: Install Node Canvas by running 'sudo apt-get install build-essential libcairo2-dev libpango1.0-dev libjpeg-dev libgif-dev librsvg2-dev && npm install canvas'
 
 Create a discord bot
 Create osu! API Key
