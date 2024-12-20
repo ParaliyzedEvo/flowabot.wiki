@@ -15,6 +15,23 @@
         - [Step 6: Install Dotnet](https://github.com/ParaliyzedEvo/flowabot/wiki/Prerequisites#setting-up-wsl-on-your-machine)
         - [Step 7: Install Node Canvas](https://github.com/ParaliyzedEvo/flowabot/wiki/Prerequisites#setting-up-wsl-on-your-machine)
 
+    - [Create a discord bot](https://github.com/ParaliyzedEvo/flowabot/wiki/Prerequisites#create-a-discord-bot)
+        - Step 1: [Discord Dev Portal](https://discord.com/developers/applications)
+        - Step 2: [Create an application](https://discord.com/developers/applications)
+        - Step 3: [General Information Tab](https://github.com/ParaliyzedEvo/flowabot/wiki/Prerequisites#create-a-discord-bot)
+        - Step 4: [OAuth2 Tab](https://github.com/ParaliyzedEvo/flowabot/wiki/Prerequisites#create-a-discord-bot)
+        - Step 5: [Create invite link](https://github.com/ParaliyzedEvo/flowabot/wiki/Prerequisites#create-a-discord-bot)
+        - Step 6: [Invite bot to server](https://github.com/ParaliyzedEvo/flowabot/wiki/Prerequisites#create-a-discord-bot)
+        - Step 7: [Bot Tab](https://github.com/ParaliyzedEvo/flowabot/wiki/Prerequisites#create-a-discord-bot)
+        - Step 8: [Enable all Privileged Gateway Intents options](https://github.com/ParaliyzedEvo/flowabot/wiki/Prerequisites#create-a-discord-bot)
+
+    - Create osu! API Key and Client
+        - Step 1: [Log into osu! and go to settings](https://osu.ppy.sh/home/account/edit)
+        - Step 2: [Create new Application](https://osu.ppy.sh/home/account/edit#OAuth)
+        - Step 3: [Create Application by putting only putting down the application name](https://osu.ppy.sh/home/account/edit#OAuth)
+        - Step 4a: [Get osu! APIv1 key](https://osu.ppy.sh/home/account/edit#legacy-api)
+        - Step 4b: [Request osu! APIv1 key if you don't have one](https://osu.ppy.sh/p/api)
+
 - Steps to setup and start flowabot
     - 
     - idk
