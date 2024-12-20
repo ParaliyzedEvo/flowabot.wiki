@@ -41,4 +41,4 @@
     - [Github Issues](https://github.com/ParaliyzedEvo/flowabot/issues)
     - [Discord](https://discord.gg/XVhf65BvUT)
     - [Email](mailto:business@paraliyzed.com)
-    - [Wesbite](https://paraliyzed.net/) (All of my socials and contact info will be here, if you can't contact me on a platform, you can try different platforms)
+    - [Wesbite](https://paraliyzed.net/)
