@@ -32,6 +32,12 @@
         - Step 4a: [Get osu! APIv1 key](https://osu.ppy.sh/home/account/edit#legacy-api)
         - Step 4b: [Request osu! APIv1 key if you don't have one](https://osu.ppy.sh/p/api)
 
+    - [Install PP Repo](https://github.com/ParaliyzedEvo/flowabot/wiki/Prerequisites#install-pp-repo)
+        - idk
+
+    - [OPTIONAL](https://github.com/ParaliyzedEvo/flowabot/wiki/Prerequisites#optional)
+        - idk
+
 - Steps to setup and start flowabot
     - 
     - idk
