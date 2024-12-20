@@ -6,6 +6,8 @@ Official (unofficial) way to run flowabot on windows!
     - [Installing the pkgs](https://github.com/ParaliyzedEvo/flowabot/wiki/Prerequisites#setting-up-wsl-on-your-machine)
     - [Create a discord bot](https://github.com/ParaliyzedEvo/flowabot/wiki/Prerequisites#create-a-discord-bot)
     - [Create osu! API Key and Client](https://github.com/ParaliyzedEvo/flowabot/wiki/Prerequisites#create-osu-api-key-and-client)
+    - [Install PP Repo](https://github.com/ParaliyzedEvo/flowabot/wiki/Prerequisites#install-pp-repo)
+    - [OPTIONAL](https://github.com/ParaliyzedEvo/flowabot/wiki/Prerequisites#optional)
 
 - Setup and start flowabot
     - 
