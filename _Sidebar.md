@@ -1,19 +1,19 @@
 - Prerequisites
     - 
     - [Setting up wsl](https://github.com/ParaliyzedEvo/flowabot/wiki/Prerequisites#setting-up-wsl-on-your-machine)
-        - [Step 1: Going to BIOS](https://github.com/ParaliyzedEvo/flowabot/wiki/Prerequisites#setting-up-wsl-on-your-machine)
-        - [Step 2a: Enabling windows features on home edition](https://github.com/ParaliyzedEvo/flowabot/wiki/Prerequisites#setting-up-wsl-on-your-machine)
-        - [Step 2b: Enabling windows features on pro edition](https://github.com/ParaliyzedEvo/flowabot/wiki/Prerequisites#setting-up-wsl-on-your-machine)
-        - [Step 3: Downloading Ubuntu](https://github.com/ParaliyzedEvo/flowabot/wiki/Prerequisites#setting-up-wsl-on-your-machine)
+        - Step 1: [Going to BIOS](https://github.com/ParaliyzedEvo/flowabot/wiki/Prerequisites#setting-up-wsl-on-your-machine)
+        - Step 2a: [Enabling windows features on home edition](https://github.com/ParaliyzedEvo/flowabot/wiki/Prerequisites#setting-up-wsl-on-your-machine)
+        - Step 2b: [Enabling windows features on pro edition](https://github.com/ParaliyzedEvo/flowabot/wiki/Prerequisites#setting-up-wsl-on-your-machine)
+        - Step 3: [Downloading Ubuntu](https://github.com/ParaliyzedEvo/flowabot/wiki/Prerequisites#setting-up-wsl-on-your-machine)
 
     - [Installing the pkgs](https://github.com/ParaliyzedEvo/flowabot/wiki/Prerequisites#setting-up-wsl-on-your-machine)
-        - [Step 1: Install Git](https://github.com/ParaliyzedEvo/flowabot/wiki/Prerequisites#setting-up-wsl-on-your-machine)
-        - [Step 2: Install software properties](https://github.com/ParaliyzedEvo/flowabot/wiki/Prerequisites#setting-up-wsl-on-your-machine)
-        - [Step 3: Install Node.js](https://github.com/ParaliyzedEvo/flowabot/wiki/Prerequisites#setting-up-wsl-on-your-machine)
-        - [Step 4: Install GCC](https://github.com/ParaliyzedEvo/flowabot/wiki/Prerequisites#setting-up-wsl-on-your-machine)
-        - [Step 5: Install Node-gyp](https://github.com/ParaliyzedEvo/flowabot/wiki/Prerequisites#setting-up-wsl-on-your-machine)
-        - [Step 6: Install Dotnet](https://github.com/ParaliyzedEvo/flowabot/wiki/Prerequisites#setting-up-wsl-on-your-machine)
-        - [Step 7: Install Node Canvas](https://github.com/ParaliyzedEvo/flowabot/wiki/Prerequisites#setting-up-wsl-on-your-machine)
+        - Step 1: [Install Git](https://github.com/ParaliyzedEvo/flowabot/wiki/Prerequisites#setting-up-wsl-on-your-machine)
+        - Step 2: [Install software properties](https://github.com/ParaliyzedEvo/flowabot/wiki/Prerequisites#setting-up-wsl-on-your-machine)
+        - Step 3: [Install Node.js](https://github.com/ParaliyzedEvo/flowabot/wiki/Prerequisites#setting-up-wsl-on-your-machine)
+        - Step 4: [Install GCC](https://github.com/ParaliyzedEvo/flowabot/wiki/Prerequisites#setting-up-wsl-on-your-machine)
+        - Step 5: [Install Node-gyp](https://github.com/ParaliyzedEvo/flowabot/wiki/Prerequisites#setting-up-wsl-on-your-machine)
+        - Step 6: [Install Dotnet](https://github.com/ParaliyzedEvo/flowabot/wiki/Prerequisites#setting-up-wsl-on-your-machine)
+        - Step 7: [Install Node Canvas](https://github.com/ParaliyzedEvo/flowabot/wiki/Prerequisites#setting-up-wsl-on-your-machine)
 
     - [Create a discord bot](https://github.com/ParaliyzedEvo/flowabot/wiki/Prerequisites#create-a-discord-bot)
         - Step 1: [Discord Dev Portal](https://discord.com/developers/applications)
@@ -25,7 +25,7 @@
         - Step 7: [Bot Tab](https://github.com/ParaliyzedEvo/flowabot/wiki/Prerequisites#create-a-discord-bot)
         - Step 8: [Enable all Privileged Gateway Intents options](https://github.com/ParaliyzedEvo/flowabot/wiki/Prerequisites#create-a-discord-bot)
 
-    - Create osu! API Key and Client
+    - [Create osu! API Key and Client](https://github.com/ParaliyzedEvo/flowabot/wiki/Prerequisites#create-osu-api-key-and-client)
         - Step 1: [Log into osu! and go to settings](https://osu.ppy.sh/home/account/edit)
         - Step 2: [Create new Application](https://osu.ppy.sh/home/account/edit#OAuth)
         - Step 3: [Create Application by putting only putting down the application name](https://osu.ppy.sh/home/account/edit#OAuth)
@@ -36,4 +36,9 @@
     - 
     - idk
 
--  Report issues [here!](https://github.com/ParaliyzedEvo/flowabot/issues)
+-  Reporting issues
+    - 
+    - [Github Issues](https://github.com/ParaliyzedEvo/flowabot/issues)
+    - [Discord](https://discord.gg/XVhf65BvUT)
+    - [Email](mailto:business@paraliyzed.com)
+    - [Wesbite](https://paraliyzed.net/) (All of my socials and contact info will be here, if you can't contact me on a platform, you can try different platforms)
