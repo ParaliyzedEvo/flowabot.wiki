@@ -54,8 +54,9 @@
         - Use External Stickers
         - Use Embedded Activities
     - These are probably the basic permissions you need, but like I said, you can edit them to your liking
-    - Step 6: Go into the bot tab and add the banner, icon, and it's username (if you want)
-    - Step 7: Under the section "Privileged Gateway Intents", I want you to enable all of the three options listed that are listed under
+    - Step 6: Copy the generated URL and paste it into your browser and invite the bot you create into one of your servers that you have perms on (preferably one that you own)
+    - Step 7: Go into the bot tab and add the banner, icon, and it's username (if you want)
+    - Step 8: Under the section "Privileged Gateway Intents", I want you to enable all of the three options listed that are listed under
 
 - Create osu! API Key and Client
     - 
