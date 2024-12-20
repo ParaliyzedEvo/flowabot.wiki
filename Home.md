@@ -1,6 +1,7 @@
 Official (unofficial) way to run flowabot on windows!
 
 - [Prerequisites](https://github.com/ParaliyzedEvo/flowabot/wiki/Prerequisites)
+    -
     - [Setting up wsl](https://github.com/ParaliyzedEvo/flowabot/wiki/Prerequisites#setting-up-wsl-on-your-machine)
     - [Installing the pkgs](https://github.com/ParaliyzedEvo/flowabot/wiki/Prerequisites#setting-up-wsl-on-your-machine)
     - [Create a discord bot](https://github.com/ParaliyzedEvo/flowabot/wiki/Prerequisites#create-a-discord-bot)
