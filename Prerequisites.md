@@ -31,13 +31,13 @@
     - Step 4: Install GCC by running `sudo apt update && sudo apt install build-essential`
     - Step 5: Install Node-gyp by running `sudo apt update && sudo npm install -g node-gyp`
     - Step 6: Install Dotnet
-        - Step 6a: Download the sh script [here](https://dot.net/v1/dotnet-install.sh)
-        - Step 6b: Open your wsl in the directory of where you put the dotnet-install file by typing wsl in the top of your explorer
-        - Run the command `./dotnet-install.sh` and it should install dotnet 8.0
-        - Check if you have installed it correctly by running `dotnet --info` and should show you the directories where the .NET SDKs are installed (specifically 8.0.404) and where the .NET Runtimes are installed (should be 8.0.11)
+        - A: Download the sh script [here](https://dot.net/v1/dotnet-install.sh)
+        - B: Open your wsl in the directory of where you put the dotnet-install file by typing wsl in the top of your explorer
+        - C: Run the command `./dotnet-install.sh` and it should install dotnet 8.0
+        - D: Check if you have installed it correctly by running `dotnet --info` and should show you the directories where the .NET SDKs are installed (specifically 8.0.404) and where the .NET Runtimes are installed (should be 8.0.11)
     - Step 7: Install Node Canvas by running `sudo apt-get install build-essential libcairo2-dev libpango1.0-dev libjpeg-dev libgif-dev librsvg2-dev && npm install canvas`
 
-- Create a discord bot
+- Create a discord bot (Keep this tab open!!!)
     - 
     - Step 1: Go to the [discord dev portal](https://discord.com/developers/applications)
     - Step 2: Log in and create an application 
@@ -58,22 +58,34 @@
     - Step 7: Go into the bot tab and add the banner, icon, and it's username (if you want)
     - Step 8: Under the section "Privileged Gateway Intents", I want you to enable all of the three options listed that are listed under
 
-- Create osu! API Key and Client
+- Create osu! API Key and Client (Keep this tab open!!!)
     - 
     - Step 1: Log into your osu! account if you haven't already done so and go to settings
     - Step 2: I want you to scroll down and create a new Auth application by pressing the "New Auth Application" under own applications
     - Step 3: Create an application by just putting down the name of the application your creating
     - Step 4a: Get your osu! APIv1 key under the Legacy APIs section and it should show an application name called "osuplus", then just press show key and that's your API key
-    - Step 4b: If it doesn't show up there, request a new key at https://osu.ppy.sh/p/api
+    - Step 4b: If it doesn't show up there, request a new key at https://osu.ppy.sh/p/api 
 
-- Install PP repo
-    - 
+- Install PP repo (for !pp command and other similar commands to work)
+    -
+    - Step 1: Run this command to download the osu-tools repo and build it: `cd && git clone --recurse-submodules https://github.com/ppy/osu-tools && cd osu-tools && dotnet build`
 
 - OPTIONAL
     - 
     - Getting Twitch commands to work (!uptime,!downtime,etc)
-        - ada
-    - Getting the Pexels key (haven't done personally)
+        - Step 1: Go to the [Twitch Dev Console](https://dev.twitch.tv/console) and go to the applications tab
+        - Step 2: Go register a new application and for the application name, put whatever. For the OAuth Redirect, put `https://twitchtokengenerator.com` and create it
+        - Step 3: Press manage on your new application and create a new secret id at the bottom of the page
+        - Step 4: Go to the [Twitch Token Generator](https://twitchtokengenerator.com)
+        - Step 5: Put in your Client ID and Client Secret into the first two boxes you see
+        - Step 6: Go to the 'Available Token Scopes' section and enable these scopes:
+            - user:read:email
+            - analytics:read:games
+            - chat:read
+            - channel:read:stream_key
+        - Step 7: At the bottom of the scope options, press generate token and it should prompt you to authorize your application you created
+        - Step 8: Authorize your application and it should redirect you to the generator website where I want you to **Keep this tab open!!!** 
+    - Getting the Pexels API key (haven't done personally)
         - Read the documentation [here](https://www.pexels.com/api/documentation/#authorization)
-    - Getting the Last_fm key (haven't done personally)
+    - Getting the Last_fm API key (haven't done personally)
         - Read the documentation [here](https://www.last.fm/api/authentication)
