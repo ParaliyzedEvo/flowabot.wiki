@@ -33,10 +33,12 @@
         - Step 4b: [Request osu! APIv1 key if you don't have one](https://osu.ppy.sh/p/api)
 
     - [Install PP Repo](https://github.com/ParaliyzedEvo/flowabot/wiki/Prerequisites#install-pp-repo)
-        - idk
+        - Step 1: [Download and build osu-tools repo](https://github.com/ParaliyzedEvo/flowabot/wiki/Prerequisites#install-pp-repo)
 
     - [OPTIONAL](https://github.com/ParaliyzedEvo/flowabot/wiki/Prerequisites#optional)
-        - idk
+        - [Getting Twitch commands](https://github.com/ParaliyzedEvo/flowabot/wiki/Prerequisites#optional)
+        - [Getting the Pexels API key](https://github.com/ParaliyzedEvo/flowabot/wiki/Prerequisites#optional)
+        - [Getting the Last_fm API key](https://github.com/ParaliyzedEvo/flowabot/wiki/Prerequisites#optional)
 
 - Steps to setup and start flowabot
     - 
