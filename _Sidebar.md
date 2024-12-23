@@ -43,8 +43,7 @@
 
 - [Setup and start flowabot](https://github.com/ParaliyzedEvo/flowabot/wiki/Setup-and-start-flowabot)
     - 
-    - [Download and build flowabot](https://github.com/ParaliyzedEvo/flowabot/wiki/Setup-and-start-flowabot)
-    - [Install the required emojis on the server for the bot](https://github.com/ParaliyzedEvo/flowabot/wiki/Setup-and-start-flowabot)
+    - [Downloading and building flowabot](https://github.com/ParaliyzedEvo/flowabot/wiki/Setup-and-start-flowabot)
     - [Setup the config](https://github.com/ParaliyzedEvo/flowabot/wiki/Setup-and-start-flowabot)
     - [Run the bot!](https://github.com/ParaliyzedEvo/flowabot/wiki/Setup-and-start-flowabot)
 
