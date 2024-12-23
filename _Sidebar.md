@@ -37,6 +37,7 @@
 
     - [OPTIONAL](https://github.com/ParaliyzedEvo/flowabot/wiki/Prerequisites#optional)
         - [Getting Twitch commands](https://github.com/ParaliyzedEvo/flowabot/wiki/Prerequisites#optional)
+        - [Installing ffmpeg](https://github.com/ParaliyzedEvo/flowabot/wiki/Prerequisites#optional)
         - [Getting the Pexels API key](https://github.com/ParaliyzedEvo/flowabot/wiki/Prerequisites#optional)
         - [Getting the Last_fm API key](https://github.com/ParaliyzedEvo/flowabot/wiki/Prerequisites#optional)
 
