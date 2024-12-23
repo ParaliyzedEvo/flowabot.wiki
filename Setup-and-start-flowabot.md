@@ -1,0 +1,18 @@
+- Download and build flowabot by running this command: `cd && git clone https://github.com/paraliyzedevo/flowabot.git && cd flowabot && npm i`
+- Install the required emojis on the server for the bot by running `npm run emojis` in the same directory you are in
+- Setup the config by running `npm run config` in the same directory you are in
+    - For command prefix, this is the thing you put before the command (ex. !pp). You can leave this at the default value or change it
+    - For the next four, just go past them unless you want to change the paths and/or disable debug messages
+    - For the ffmpeg path, if you did this optional step in [OPTIONAL](https://github.com/ParaliyzedEvo/flowabot/wiki/Prerequisites#optional), put the ffmpeg path you got into the terminal
+    - For the PerformanceCalculator.dll path, if you followed my steps, it should be located at `/home/YOUR_USERNAME/osu-tools/PerformanceCalculator/bin/Debug/net8.0/PerformanceCalculator.dll` and put it into the terminal
+    - Leave beatmap API as is unless you have another server you want to use
+    - For the discord bot token, head back over to the [Discord Dev Portal](https://discord.com/developers/applications) and head over to the bot tab in your application and reset your token. Once you do that, copy and paste the generated token into the terminal
+    - For the Discord Client ID, head over to the General Information tab in your application and copy and paste the application id into the terminal
+    - For the osu!api key, put the key you got from https://osu.ppy.sh/p/api and copy and paste the osuplus key into the terminal
+    - For the osu client id, copy and paste the client id from the application you created under own clients in the osu! settings
+    - For the osu client secret, copy and paste the client secret from the application you created under own clients in the osu! settings
+    - Twitch Client ID
+    - Twitch Token
+    - Pexels API Key
+    - Last.fm API Key
+- Run the bot! `npm start`
