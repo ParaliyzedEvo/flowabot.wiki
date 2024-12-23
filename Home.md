@@ -9,8 +9,12 @@ Official (unofficial) way to run flowabot on windows!
     - [Install PP Repo](https://github.com/ParaliyzedEvo/flowabot/wiki/Prerequisites#install-pp-repo)
     - [OPTIONAL](https://github.com/ParaliyzedEvo/flowabot/wiki/Prerequisites#optional)
 
-- Setup and start flowabot
+- [Setup and start flowabot](https://github.com/ParaliyzedEvo/flowabot/wiki/Setup-and-start-flowabot)
     - 
+    - [Download and build flowabot](https://github.com/ParaliyzedEvo/flowabot/wiki/Setup-and-start-flowabot)
+    - [Install the required emojis on the server for the bot](https://github.com/ParaliyzedEvo/flowabot/wiki/Setup-and-start-flowabot)
+    - [Setup the config](https://github.com/ParaliyzedEvo/flowabot/wiki/Setup-and-start-flowabot)
+    - [Run the bot!](https://github.com/ParaliyzedEvo/flowabot/wiki/Setup-and-start-flowabot)
 
 - Reporting Issues
     - 
