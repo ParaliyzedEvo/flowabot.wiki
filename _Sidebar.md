@@ -1,4 +1,4 @@
-- Prerequisites
+- [Prerequisites](https://github.com/ParaliyzedEvo/flowabot/wiki/Prerequisites)
     - 
     - [Setting up wsl](https://github.com/ParaliyzedEvo/flowabot/wiki/Prerequisites#setting-up-wsl-on-your-machine)
         - Step 1: [Going to BIOS](https://github.com/ParaliyzedEvo/flowabot/wiki/Prerequisites#setting-up-wsl-on-your-machine)
@@ -41,9 +41,12 @@
         - [Getting the Pexels API key](https://github.com/ParaliyzedEvo/flowabot/wiki/Prerequisites#optional)
         - [Getting the Last_fm API key](https://github.com/ParaliyzedEvo/flowabot/wiki/Prerequisites#optional)
 
-- Steps to setup and start flowabot
+- [Setup and start flowabot](https://github.com/ParaliyzedEvo/flowabot/wiki/Setup-and-start-flowabot)
     - 
-    - idk
+    - [Download and build flowabot](https://github.com/ParaliyzedEvo/flowabot/wiki/Setup-and-start-flowabot)
+    - [Install the required emojis on the server for the bot](https://github.com/ParaliyzedEvo/flowabot/wiki/Setup-and-start-flowabot)
+    - [Setup the config](https://github.com/ParaliyzedEvo/flowabot/wiki/Setup-and-start-flowabot)
+    - [Run the bot!](https://github.com/ParaliyzedEvo/flowabot/wiki/Setup-and-start-flowabot)
 
 -  Reporting issues
     - 
