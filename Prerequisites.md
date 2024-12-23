@@ -84,7 +84,10 @@
             - chat:read
             - channel:read:stream_key
         - Step 7: At the bottom of the scope options, press generate token and it should prompt you to authorize your application you created
-        - Step 8: Authorize your application and it should redirect you to the generator website where I want you to **Keep this tab open!!!** 
+        - Step 8: Authorize your application and it should redirect you to the generator website where I want you to **Keep this tab open!!!**
+    - Installing ffmpeg (for better and faster renders) **Keep this tab open!!!**
+        - Install ffmpeg by running: `sudo apt update && sudo apt install ffmpeg`
+        - Find where ffmpeg is installed by running: `which ffmpeg` 
     - Getting the Pexels API key (haven't done personally)
         - Read the documentation [here](https://www.pexels.com/api/documentation/#authorization)
     - Getting the Last_fm API key (haven't done personally)
