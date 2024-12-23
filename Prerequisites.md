@@ -60,10 +60,10 @@
 
 - Create osu! API Key and Client (Keep this tab open!!!)
     - 
-    - Step 1: Log into your osu! account if you haven't already done so and go to settings
-    - Step 2: I want you to scroll down and create a new Auth application by pressing the "New Auth Application" under own applications
+    - Step 1: Log into your osu! account if you haven't already done so and go to [settings](https://osu.ppy.sh/home/account/edit)
+    - Step 2: I want you to scroll down and create a new Auth application by pressing the "New Auth Application" under [own applications](https://osu.ppy.sh/home/account/edit#OAuth)
     - Step 3: Create an application by just putting down the name of the application your creating
-    - Step 4a: Get your osu! APIv1 key under the Legacy APIs section and it should show an application name called "osuplus", then just press show key and that's your API key
+    - Step 4a: Get your osu! APIv1 key under the [Legacy APIs](https://osu.ppy.sh/home/account/edit#legacy-api) section and it should show an application name called "osuplus", then just press show key and that's your API key
     - Step 4b: If it doesn't show up there, request a new key at https://osu.ppy.sh/p/api 
 
 - Install PP repo (for !pp command and other similar commands to work)
