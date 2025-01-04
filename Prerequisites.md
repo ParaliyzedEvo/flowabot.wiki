@@ -84,7 +84,7 @@
             - chat:read
             - channel:read:stream_key
         - Step 7: At the bottom of the scope options, press generate token and it should prompt you to authorize your application you created
-        - Step 8: Authorize your application and it should redirect you to the generator website where I want you to **Keep this tab open!!!** and store the refresh token somewhere in case the token doesn't work for some reason as you can you the token generator to refresh your token
+        - Step 8: Authorize your application and it should redirect you to the generator website where I want you to **Keep this tab open!!!**
     - Installing ffmpeg (for better and faster renders) **Keep this tab open!!!**
         - Install ffmpeg by running: `sudo apt update && sudo apt install ffmpeg`
         - Find where ffmpeg is installed by running: `which ffmpeg` 
