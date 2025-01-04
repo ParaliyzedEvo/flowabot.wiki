@@ -7,8 +7,8 @@
     - Step 1: Setup the config by running `npm run config` in the same directory you are in
         - A: For command prefix, this is the thing you put before the command (ex. !pp). You can leave this at the default value or change it
         - B: For the next four, just go past them unless you want to change the paths and/or disable debug messages
-        - C: For the ffmpeg path, if you did this optional step in [OPTIONAL](https://github.com/ParaliyzedEvo/flowabot/wiki/Prerequisites#optional), put the ffmpeg path you got into the terminal
-        - D: For the PerformanceCalculator.dll path, if you followed my steps, it should be located at `/home/YOUR_USERNAME/osu-tools/PerformanceCalculator/bin/Debug/net8.0/PerformanceCalculator.dll` and put it into the terminal
+        - C: (OPTIONAL) For the ffmpeg path, put the ffmpeg path you got into the terminal
+        - D: For the PerformanceCalculator.dll path, if you followed my steps correctly, it should be located at `/home/YOUR_USERNAME/osu-tools/PerformanceCalculator/bin/Debug/net8.0/PerformanceCalculator.dll` and put it into the terminal
         - E: Leave beatmap API as is unless you have another server you want to use
         - F: For the discord bot token, head back over to the [Discord Dev Portal](https://discord.com/developers/applications) and head over to the bot tab in your application and reset your token. Once you do that, copy and paste the generated token into the terminal
         - G: For the Discord Client ID, head over to the General Information tab in your application and copy and paste the application id into the terminal
@@ -16,11 +16,11 @@
         - I: For the osu client id, copy and paste the client id from the application you created under own clients in the osu! settings
         - J: For the osu client secret, copy and paste the client secret from the application you created under own clients in the osu! settings
         - K: I don't really know how this works, so skip it for now unless you know how to set it up (tell me how via issue or discussion as I would like to add this in the wiki)
-        - L: Go to back to your [Twitch Token Generator](https://twitchtokengenerator.com/) tab and copy and paste the Client ID shown under Generated Tokens
-        - M: Go to back to your [Twitch Token Generator](https://twitchtokengenerator.com/) tab and copy and paste the Access Token shown under Generated Tokens
-        - N: Go to back to your [Twitch Token Generator](https://twitchtokengenerator.com/) tab and copy and paste the Refresh Token shown under Generated Tokens
-        - O: Put your Pexels API Key that you got here
-        - P: Put your Last.fm API Key that you got here
+        - L: (OPTIONAL) Go to back to your [Twitch Token Generator](https://twitchtokengenerator.com/) tab and copy and paste the Client ID shown under Generated Tokens
+        - M: (OPTIONAL) Go to back to your [Twitch Token Generator](https://twitchtokengenerator.com/) tab and copy and paste the Access Token shown under Generated Tokens
+        - N: (OPTIONAL) Go to back to your [Twitch Token Generator](https://twitchtokengenerator.com/) tab and copy and paste the Refresh Token shown under Generated Tokens
+        - O: (OPTIONAL) Put your Pexels API Key that you got here
+        - P: (OPTIONAL) Put your Last.fm API Key that you got here
 - Run the bot!
     -    
     - Step 1: Start the bot by running: `npm start`
