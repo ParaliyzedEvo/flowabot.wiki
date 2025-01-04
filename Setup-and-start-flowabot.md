@@ -15,10 +15,11 @@
         - H: For the osu!api key, put the key you got from https://osu.ppy.sh/p/api and copy and paste the osuplus key into the terminal
         - I: For the osu client id, copy and paste the client id from the application you created under own clients in the osu! settings
         - J: For the osu client secret, copy and paste the client secret from the application you created under own clients in the osu! settings
-        - K: Go to back [Twitch Token Generator](https://twitchtokengenerator.com/) and copy and paste the Client ID shown under Generated Tokens
-        - L: Go to back [Twitch Token Generator](https://twitchtokengenerator.com/) and copy and paste the Access Token shown under Generated Tokens
-        - M: Put your Pexels API Key that you got here
-        - N: Put your Last.fm API Key that you got here
+        - K: Go to back to your [Twitch Token Generator](https://twitchtokengenerator.com/) tab and copy and paste the Client ID shown under Generated Tokens
+        - L: Go to back to your [Twitch Token Generator](https://twitchtokengenerator.com/) tab and copy and paste the Access Token shown under Generated Tokens
+        - M: Go to back to your [Twitch Token Generator](https://twitchtokengenerator.com/) tab and copy and paste the Refresh Token shown under Generated Tokens
+        - N: Put your Pexels API Key that you got here
+        - O: Put your Last.fm API Key that you got here
 - Run the bot!
     -    
     - Step 1: Start the bot by running: `npm start`
