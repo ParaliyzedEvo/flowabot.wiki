@@ -32,7 +32,7 @@
     - Step 5: Install Node-gyp by running `sudo apt update && sudo npm install -g node-gyp`
     - Step 6: Install Dotnet
         - A: Download the sh script [here](https://dot.net/v1/dotnet-install.sh)
-        - B: Open your wsl in the directory of where you put the dotnet-install file by typing wsl in the top of your explorer
+        - B: Open your wsl in the directory of where you put the dotnet-install file by typing wsl on the top of your explorer
         - C: Run the command `./dotnet-install.sh` and it should install dotnet 8.0
         - D: Check if you have installed it correctly by running `dotnet --info` and should show you the directories where the .NET SDKs are installed (specifically 8.0.404) and where the .NET Runtimes are installed (should be 8.0.11)
     - Step 7: Install Node Canvas by running `sudo apt-get install build-essential libcairo2-dev libpango1.0-dev libjpeg-dev libgif-dev librsvg2-dev && npm install canvas`
