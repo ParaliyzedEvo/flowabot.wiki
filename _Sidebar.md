@@ -30,7 +30,7 @@
     - [Create osu! API Key and Client](https://github.com/ParaliyzedEvo/flowabot/wiki/Prerequisites#create-osu-api-key-and-client)
         - Step 1: [Log into osu! and go to settings](https://osu.ppy.sh/home/account/edit)
         - Step 2: [Create new Application](https://osu.ppy.sh/home/account/edit#OAuth)
-        - Step 3: [Create Application by putting only putting down the application name](https://osu.ppy.sh/home/account/edit#OAuth)
+        - Step 3: [Create Application name](https://osu.ppy.sh/home/account/edit#OAuth)
         - Step 4a: [Get osu! APIv1 key](https://osu.ppy.sh/home/account/edit#legacy-api)
         - Step 4b: [Request osu! APIv1 key if you don't have one](https://osu.ppy.sh/p/api)
 
