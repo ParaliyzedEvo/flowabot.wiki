@@ -72,6 +72,21 @@
     -
     - Step 1: Run this command to download the osu-tools repo and build it: `cd && git clone --recurse-submodules https://github.com/ppy/osu-tools && cd osu-tools && dotnet build`
 
+- Install both new and old oppai (difficulty and pp calculator) for oppai commands to work
+    - 
+    - Step 1: Downloading new oppai
+        - A: Download the repo and unzip the repo by doing `wget https://github.com/Francesco149/oppai-ng/archive/HEAD.tar.gz && tar xf HEAD.tar.gz`
+        - B: Go into the repo and build it by doing `cd oppai-ng-* && ./build`
+        - C: Move the oppai file into /usr/bin by doing `sudo install -Dm 755 oppai /usr/bin/oppai`
+        - D: Check if it works by running `oppai`
+        - E: Remove the repo by doing `cd && rm -rf oppai-ng-*`
+    - Step 2: Downloading old oppai
+        - A: Download the repo and build it by doing `git clone https://github.com/Francesco149/oppai.git && cd oppai && ./build.sh`
+        - B: Rename the oppai file to oppaiold by doing `mv oppai oppaiold`
+        - C: Move the oppaiold file into /usr/bin by doing `sudo install -Dm 755 oppaiold /usr/bin/oppaiold`
+        - D: Check if it works by doing `oppaiold`
+        - E: Remove the repo by doing `cd && rm -rf oppai`
+
 - OPTIONAL
     - 
     - Getting Twitch commands to work (!uptime,!downtime,etc)
