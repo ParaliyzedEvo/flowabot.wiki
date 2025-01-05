@@ -75,7 +75,7 @@
 - Install both new and old oppai (difficulty and pp calculator) for oppai commands to work
     - 
     - Step 1: Downloading new oppai
-        - A: Download the repo and unzip the repo by doing `wget https://github.com/Francesco149/oppai-ng/archive/HEAD.tar.gz && tar xf HEAD.tar.gz`
+        - A: Download the repo and unzip the repo by doing `wget https://github.com/Francesco149/oppai-ng/archive/HEAD.tar.gz && tar xf HEAD.tar.gz && rm HEAD.tar.gz`
         - B: Go into the repo and build it by doing `cd oppai-ng-* && ./build`
         - C: Move the oppai file into /usr/bin by doing `sudo install -Dm 755 oppai /usr/bin/oppai`
         - D: Check if it works by running `oppai`
