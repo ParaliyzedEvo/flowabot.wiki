@@ -14,6 +14,8 @@
         - Step 5: [Install Node-gyp](https://github.com/ParaliyzedEvo/flowabot/wiki/Prerequisites#setting-up-wsl-on-your-machine)
         - Step 6: [Install Dotnet](https://github.com/ParaliyzedEvo/flowabot/wiki/Prerequisites#setting-up-wsl-on-your-machine)
         - Step 7: [Install Node Canvas](https://github.com/ParaliyzedEvo/flowabot/wiki/Prerequisites#setting-up-wsl-on-your-machine)
+        - Step 8: [Install libssl1.1](https://github.com/ParaliyzedEvo/flowabot/wiki/Prerequisites#setting-up-wsl-on-your-machine)
+        - Step 9: [Install libssl-dev](https://github.com/ParaliyzedEvo/flowabot/wiki/Prerequisites#setting-up-wsl-on-your-machine)
 
     - [Create a discord bot](https://github.com/ParaliyzedEvo/flowabot/wiki/Prerequisites#create-a-discord-bot)
         - Step 1: [Discord Dev Portal](https://discord.com/developers/applications)
