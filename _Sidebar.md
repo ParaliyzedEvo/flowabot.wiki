@@ -34,6 +34,9 @@
 
     - [Install PP Repo](https://github.com/ParaliyzedEvo/flowabot/wiki/Prerequisites#install-pp-repo)
         - Step 1: [Download and build osu-tools repo](https://github.com/ParaliyzedEvo/flowabot/wiki/Prerequisites#install-pp-repo)
+    - [Install both new and old oppai](https://github.com/ParaliyzedEvo/flowabot/wiki/Prerequisites#install-both-new-and-old-oppai-difficulty-and-pp-calculator-for-oppai-commands-to-work)
+        - Step 1: [Downloading new oppai](https://github.com/ParaliyzedEvo/flowabot/wiki/Prerequisites#install-pp-repo)
+        - Step 2: [Downloading old oppai](https://github.com/ParaliyzedEvo/flowabot/wiki/Prerequisites#install-pp-repo)
 
     - [OPTIONAL](https://github.com/ParaliyzedEvo/flowabot/wiki/Prerequisites#optional)
         - [Getting Twitch commands](https://github.com/ParaliyzedEvo/flowabot/wiki/Prerequisites#optional)
