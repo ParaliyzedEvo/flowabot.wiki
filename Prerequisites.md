@@ -27,7 +27,7 @@
     - 
     - Step 1: Install Git by running `sudo apt update && sudo apt install git`
     - Step 2: Install software properties by running `sudo apt update && sudo apt-get install curl software-properties-common`
-    - Step 3: Install Node.js by running `sudo apt update && curl -sL https://deb.nodesource.com/setup_22.x | sudo -E bash - && sudo apt-get install nodejs`
+    - Step 3: Install Node.js by running `sudo apt update && curl -sL https://deb.nodesource.com/setup_23.x | sudo -E bash - && sudo apt-get install nodejs`
     - Step 4: Install GCC by running `sudo apt update && sudo apt install build-essential`
     - Step 5: Install Node-gyp by running `sudo apt update && sudo npm install -g node-gyp`
     - Step 6: Install Dotnet
