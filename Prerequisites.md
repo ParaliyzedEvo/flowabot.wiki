@@ -36,8 +36,8 @@
         - C: Run the command `./dotnet-install.sh` and it should install dotnet 8.0
         - D: Check if you have installed it correctly by running `dotnet --info` and should show you the directories where the .NET SDKs are installed (specifically 8.0.404) and where the .NET Runtimes are installed (should be 8.0.11)
     - Step 7: Install Node Canvas by running `sudo apt-get install build-essential libcairo2-dev libpango1.0-dev libjpeg-dev libgif-dev librsvg2-dev && npm install canvas`
-    - Step 8: Install libssl1.1 by running `cd && wget http://security.ubuntu.com/ubuntu/pool/main/o/openssl/libssl1.1_1.1.1f-1ubuntu2.23_amd64.deb && sudo dpkg -i libssl1.1_1.1.1f-1ubuntu2.23_amd64.deb && rm libssl1.1_1.1.1f-1ubuntu2.23_amd64.deb`
-    - Step 9: Install libssl-dev by running `cd && wget http://security.ubuntu.com/ubuntu/pool/main/o/openssl/libssl-dev_1.1.1f-1ubuntu2.23_amd64.deb && sudo dpkg -i libssl-dev_1.1.1f-1ubuntu2.23_amd64.deb && rm libssl-dev_1.1.1f-1ubuntu2.23_amd64.deb`
+    - Step 8: Install libssl1.1 by running `cd && wget http://security.ubuntu.com/ubuntu/pool/main/o/openssl/libssl1.1_1.1.1f-1ubuntu2.24_amd64.deb && sudo dpkg -i libssl1.1_1.1.1f-1ubuntu2.24_amd64.deb && rm libssl1.1_1.1.1f-1ubuntu2.24_amd64.deb`
+    - Step 9: Install libssl-dev by running `cd && wget http://security.ubuntu.com/ubuntu/pool/main/o/openssl/libssl-dev_1.1.1f-1ubuntu2.24_amd64.deb && sudo dpkg -i libssl-dev_1.1.1f-1ubuntu2.24_amd64.deb && rm libssl-dev_1.1.1f-1ubuntu2.24_amd64.deb`
 
 - Create a discord bot (Keep this tab open!!!)
     - 
