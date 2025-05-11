@@ -6,7 +6,7 @@
         - Step 2b: [Enabling windows features on pro edition](https://github.com/ParaliyzedEvo/flowabot/wiki/Prerequisites#setting-up-wsl-on-your-machine)
         - Step 3: [Downloading Ubuntu](https://github.com/ParaliyzedEvo/flowabot/wiki/Prerequisites#setting-up-wsl-on-your-machine)
 
-    - [Installing the pkgs](https://github.com/ParaliyzedEvo/flowabot/wiki/Prerequisites#setting-up-wsl-on-your-machine)
+    - [Installing the pkgs](https://github.com/ParaliyzedEvo/flowabot/wiki/Prerequisites#installing-the-necessary-pkgs-to-run-flowabot)
         - Step 1: [Install Git](https://github.com/ParaliyzedEvo/flowabot/wiki/Prerequisites#setting-up-wsl-on-your-machine)
         - Step 2: [Install software properties](https://github.com/ParaliyzedEvo/flowabot/wiki/Prerequisites#setting-up-wsl-on-your-machine)
         - Step 3: [Install Node.js](https://github.com/ParaliyzedEvo/flowabot/wiki/Prerequisites#setting-up-wsl-on-your-machine)
@@ -49,9 +49,9 @@
 
 - [Setup and start flowabot](https://github.com/ParaliyzedEvo/flowabot/wiki/Setup-and-start-flowabot)
     - 
-    - [Downloading and building flowabot](https://github.com/ParaliyzedEvo/flowabot/wiki/Setup-and-start-flowabot)
-    - [Setup the config](https://github.com/ParaliyzedEvo/flowabot/wiki/Setup-and-start-flowabot)
-    - [Run the bot!](https://github.com/ParaliyzedEvo/flowabot/wiki/Setup-and-start-flowabot)
+    - [Downloading and building flowabot](https://github.com/ParaliyzedEvo/flowabot/wiki/Setup-and-start-flowabot#downloading-and-building-flowabot)
+    - [Setup the config](https://github.com/ParaliyzedEvo/flowabot/wiki/Setup-and-start-flowabot#setting-up-the-config)
+    - [Run the bot!](https://github.com/ParaliyzedEvo/flowabot/wiki/Setup-and-start-flowabot#run-the-bot)
 
 -  Reporting issues
     - 
