@@ -110,4 +110,6 @@
     - Getting the Pexels API key (haven't done personally)
         - Read the documentation [here](https://www.pexels.com/api/documentation/#authorization)
     - Getting the Last_fm API key (haven't done personally)
-        - Read the documentation [here](https://www.last.fm/api/authentication)
+        - Step 1: Go to https://www.last.fm/api/account/create and log in
+        - Step 2: Enter your application name and either put dummy urls or leave them blank (along with description)
+        - Step 3: Get api key and copy it
