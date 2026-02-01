@@ -1,6 +1,6 @@
 Official (unofficial) way to run flowabot on windows!
 
-- [Prerequisites](https://github.com/ParaliyzedEvo/flowabot/wiki/Prerequisites) (You can now skip this step by using the provided docker and start.sh instead, js install an env file in root)
+- [Prerequisites](https://github.com/ParaliyzedEvo/flowabot/wiki/Prerequisites)
     -
     - [Setting up wsl](https://github.com/ParaliyzedEvo/flowabot/wiki/Prerequisites#setting-up-wsl-on-your-machine)
     - [Installing the pkgs](https://github.com/ParaliyzedEvo/flowabot/wiki/Prerequisites#installing-the-necessary-pkgs-to-run-flowabot)
