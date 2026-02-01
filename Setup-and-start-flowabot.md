@@ -23,4 +23,5 @@
         - P: (OPTIONAL) Put your Last.fm API Key that you got here
 - Run the bot!
     -    
-    - Step 1: Start the bot by running: `npm start`
+    - Step 1: Add required emojis by doing: `npm run emojis`
+    - Step 2: Start the bot by running: `npm start`
