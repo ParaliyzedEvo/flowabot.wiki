@@ -1,4 +1,4 @@
-# **NOTE: You can now skip the first two steps by using the provided dockerfile and start.sh instead, js install an env file in root**
+# **NOTE: You can now skip the first two steps by using the provided dockerfile and start.sh instead, just install an env file in root**
 
 - Setting up wsl on your machine
     - 
