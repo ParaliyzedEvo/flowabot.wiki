@@ -48,7 +48,7 @@
   * Step 9: Install OpenSSL development packages by running `sudo apt install libssl-dev`
   * Step 10: Install flowabot dependencies by running `npm install`
 
-    * A: If canvas fails to install, run `npm install canvas` and then rerun `npm install`
+    * A: If @napi-rs/canvas fails to install, make sure you completed Step 8 first without errors, then rerun npm install
   * Step 11: Verify that the correct Node.js version is being used by running `nvm current`
 
     * A: This should match the version specified in the repository's `.nvmrc` file (currently 26.3.0)
