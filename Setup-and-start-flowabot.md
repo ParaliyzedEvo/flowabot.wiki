@@ -1,6 +1,6 @@
-- Downloading and building flowabot
+- Building flowabot
     -
-    - Step 1: Download and build flowabot by running this command: `cd && git clone https://github.com/paraliyzedevo/flowabot.git && cd flowabot && npm i`
+    - Step 1: Download and build flowabot by running this command: `npm i`
     - Step 2: Install the required emojis on the server for the bot by running `npm run emojis` in the same directory you are in
 - Setting up the config
     -
