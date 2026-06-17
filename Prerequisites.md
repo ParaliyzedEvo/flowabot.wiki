@@ -25,9 +25,9 @@
         - Go to search bar and open Terminal (if you don't have this app, please install it via Microsoft store, it's a great app for all terminals installed in your system) and open up a new tab of Ubuntu
         - Go through the setup process and boom, you have wsl running on your system
 
-- Installing the necessary pkgs to run flowabot
+- Installing the necessary pkgs to run flowabot and flowabott itself
     - 
-    - Step 1: Install Git by running `sudo apt update && sudo apt install git`
+    - Step 1: Install Git by running `cd && sudo apt update && sudo apt install git && git clone https://github.com/paraliyzedevo/flowabot.git && cd flowabot`
     - Step 2: Install software properties by running `sudo apt update && sudo apt-get install curl software-properties-common`
     - Step 3: Install Node.js by running `sudo apt update && curl -sL https://deb.nodesource.com/setup_22.x | sudo -E bash - && sudo apt-get install nodejs`
     - Step 4: Install GCC by running `sudo apt update && sudo apt install build-essential`
