@@ -25,23 +25,33 @@
         - Go to search bar and open Terminal (if you don't have this app, please install it via Microsoft store, it's a great app for all terminals installed in your system) and open up a new tab of Ubuntu
         - Go through the setup process and boom, you have wsl running on your system
 
-- Installing the necessary pkgs to run flowabot and flowabott itself
-    - 
-    - Step 1: Install Git by running `cd && sudo apt update && sudo apt install git && git clone https://github.com/paraliyzedevo/flowabot.git && cd flowabot`
-    - Step 2: Install software properties by running `sudo apt update && sudo apt-get install curl software-properties-common`
-    - Step 3: Install Node.js by running `sudo apt update && curl -sL https://deb.nodesource.com/setup_22.x | sudo -E bash - && sudo apt-get install nodejs`
-    - Step 4: Install GCC by running `sudo apt update && sudo apt install build-essential`
-    - Step 5: Install Node-gyp by running `sudo apt update && sudo npm install -g node-gyp`
-    - Step 6: Install Dotnet
-        - A: Download the sh script by doing `wget https://dot.net/v1/dotnet-install.sh`
-        - B: Open your wsl in the directory of where you put the dotnet-install file by typing wsl on the top of your explorer
-        - C: Run the command `./dotnet-install.sh` and it should install dotnet 8.0
-        - D: Run `nano ~/.bashrc` and add this line at the bottom of the file: `export PATH="$HOME/.dotnet:$PATH"`
-        - E: Reload the file by doing `source source ~/.bashrc`
-        - F: Check if you have installed it correctly by running `dotnet --info` and should show you the directories where the .NET SDKs are installed (specifically 8.0.404) and where the .NET Runtimes are installed (should be 8.0.11)
-    - Step 7: Install Node Canvas by running `sudo apt-get install build-essential libcairo2-dev libpango1.0-dev libjpeg-dev libgif-dev librsvg2-dev && npm install canvas`
-    - Step 8: Install libssl1.1 by running `cd && wget http://security.ubuntu.com/ubuntu/pool/main/o/openssl/libssl1.1_1.1.1f-1ubuntu2.24_amd64.deb && sudo dpkg -i libssl1.1_1.1.1f-1ubuntu2.24_amd64.deb && rm libssl1.1_1.1.1f-1ubuntu2.24_amd64.deb`
-    - Step 9: Install libssl-dev by running `cd && wget http://security.ubuntu.com/ubuntu/pool/main/o/openssl/libssl-dev_1.1.1f-1ubuntu2.24_amd64.deb && sudo dpkg -i libssl-dev_1.1.1f-1ubuntu2.24_amd64.deb && rm libssl-dev_1.1.1f-1ubuntu2.24_amd64.deb`
+* ## Installing the necessary pkgs to run flowabot and flowabot itself
+
+  * Step 1: Install Git and clone flowabot by running `cd && sudo apt update && sudo apt install git && git clone https://github.com/ParaliyzedEvo/flowabot.git && cd flowabot`
+  * Step 2: Install software properties by running `sudo apt update && sudo apt install curl software-properties-common`
+  * Step 3: Install NVM (Node Version Manager) by running `curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/master/install.sh | bash`
+  * Step 4: Reload your shell by running `source ~/.bashrc`
+  * Step 5: Install and use the Node.js version required by flowabot by running `nvm install && nvm use`
+
+    * A: Verify that Node.js installed correctly by running `node -v`
+    * B: Verify that npm installed correctly by running `npm -v`
+  * Step 6: Install GCC and build tools by running `sudo apt update && sudo apt install build-essential`
+  * Step 7: Install Dotnet
+
+    * A: Download the sh script by doing `wget https://dot.net/v1/dotnet-install.sh`
+    * B: Make the script executable by doing `chmod +x dotnet-install.sh`
+    * C: Run the command `./dotnet-install.sh --channel 8.0`
+    * D: Run `nano ~/.bashrc` and add this line at the bottom of the file: `export PATH="$HOME/.dotnet:$PATH"`
+    * E: Reload the file by doing `source ~/.bashrc`
+    * F: Check if you have installed it correctly by running `dotnet --info`
+  * Step 8: Install Node Canvas dependencies by running `sudo apt install build-essential libcairo2-dev libpango1.0-dev libjpeg-dev libgif-dev librsvg2-dev`
+  * Step 9: Install OpenSSL development packages by running `sudo apt install libssl-dev`
+  * Step 10: Install flowabot dependencies by running `npm install`
+
+    * A: If canvas fails to install, run `npm install canvas` and then rerun `npm install`
+  * Step 11: Verify that the correct Node.js version is being used by running `nvm current`
+
+    * A: This should match the version specified in the repository's `.nvmrc` file (currently 26.3.0)
 
 - Create a discord bot (Keep this tab open!!!)
     - 
