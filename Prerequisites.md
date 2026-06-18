@@ -46,7 +46,8 @@
     * F: Check if you have installed it correctly by running `dotnet --info`
   * Step 8: Install Node Canvas dependencies by running `sudo apt install build-essential libcairo2-dev libpango1.0-dev libjpeg-dev libgif-dev librsvg2-dev`
   * Step 9: Install OpenSSL development packages by running `sudo apt install libssl-dev`
-    * A: Add the legacy repo: `echo "deb http://archive.debian.org/debian bullseye-security main" | sudo tee -a /etc/apt/sources.list`
+
+    * A: Add the legacy repo: `echo "deb http://archive.debian.org/debian bullseye main" | sudo tee -a /etc/apt/sources.list`
     * B: Update and install: `sudo apt update && sudo apt install libssl1.1`
     * C: If you hit a GPG/signature error on that repo, you may need `sudo apt install --allow-unauthenticated libssl1.1` as a fallback
   * Step 10: Install flowabot dependencies by running `npm install`
