@@ -47,8 +47,8 @@
   * Step 8: Install Node Canvas dependencies by running `sudo apt install build-essential libcairo2-dev libpango1.0-dev libjpeg-dev libgif-dev librsvg2-dev`
   * Step 9: Install OpenSSL development packages by running `sudo apt install libssl-dev`
     * A: Add the legacy repo: `echo "deb http://archive.debian.org/debian bullseye-security main" | sudo tee -a /etc/apt/sources.list`
-    * A: Update and install: `sudo apt update && sudo apt install libssl1.1`
-    * A: If you hit a GPG/signature error on that repo, you may need `sudo apt install --allow-unauthenticated libssl1.1` as a fallback
+    * B: Update and install: `sudo apt update && sudo apt install libssl1.1`
+    * C: If you hit a GPG/signature error on that repo, you may need `sudo apt install --allow-unauthenticated libssl1.1` as a fallback
   * Step 10: Install flowabot dependencies by running `npm install`
 
     * A: If @napi-rs/canvas fails to install, make sure you completed Step 8 first without errors, then rerun npm install
