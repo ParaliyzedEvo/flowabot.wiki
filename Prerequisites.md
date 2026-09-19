@@ -40,7 +40,7 @@
 
     * A: Download the sh script by doing `wget https://dot.net/v1/dotnet-install.sh`
     * B: Make the script executable by doing `chmod +x dotnet-install.sh`
-    * C: Run the command `./dotnet-install.sh --channel 8.0`
+    * C: Run the command `./dotnet-install.sh --channel 10.0`
     * D: Run `nano ~/.bashrc` and add this line at the bottom of the file: `export PATH="$HOME/.dotnet:$PATH"`
     * E: Reload the file by doing `source ~/.bashrc`
     * F: Check if you have installed it correctly by running `dotnet --info`
